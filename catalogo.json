@@ -1,0 +1,51 @@
+[
+
+    {
+        "id": 1,
+        "titulo": "Hollow Knight",
+        "subtitulo": "Jogo criado pela Team Cherry, a história é que o personagem principal tem que libertar toda Hallownest da infecção.",
+        "ano": "Lançado em 2017",
+        "imagem": "https://images.squarespace-cdn.com/content/v1/606d159a953867291018f801/1619987722169-VV6ZASHHZNRBJW9X0PLK/Key_Art_02_layeredjpg.jpg?format=1500w"
+    },
+
+    {
+        "id": 2,
+        "titulo": "Celeste",
+        "subtitulo": "Jogo criado pelos canadenses Maddy Thorson e Noel Berry, a história conta que Madeline quer subir a montanha Celeste.",
+        "ano": "Lançado em 2018",
+        "imagem": "https://ewingsvoice.com/wp-content/uploads/2019/11/480274-celeste-nintendo-switch-front-cover.jpg"
+    },
+
+    {
+        "id": 3,
+        "titulo": "Shovel Knight",
+        "subtitulo": "Jogo criado pela Yacht Club Games, a história é que o cavaleiro tem que recuperar a cavaleira do escudo com a sua pá.",
+        "ano": "Lançado em 2014",
+        "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgCrDhkm2mLiIozNXG-Jd6tK3UMSK5KIzlUA&s"
+    },
+
+    {
+        "id": 4,
+        "titulo": "Cuphead",
+        "subtitulo": "Jogo criado pelo Studio MDHR, o jogo conta a história em que Cuphead e o Mugman perde suas almas para o Diabo. E agora tem que ir atrás dos outros devedores.",
+        "ano": "Lançado em 2017",
+        "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgZZRay_yswdeCkTk9Quv6do0C9XLiL4dTAw&s"
+    },
+    
+    {
+        "id": 5,
+        "titulo": "Katana ZERO",
+        "subtitulo": "Jogo criado pela Askiisoft, a história consiste em que você é contratado para matar pessoas, mas ao mesmo tempo tem que descobrir o está acontecendo no seu pesadelo.",
+        "ano": "Lançado em 2019",
+        "imagem": "https://upload.wikimedia.org/wikipedia/en/d/da/Katana_Zero_cover.png"
+    },
+    {
+        "id": 6,
+        "titulo": "Bloons TD 6",
+        "subtitulo": "Jogo criado pela Ninja Kiwi, o jogo é um Tower Defense, ou seja você tem que defender o mapa aonde você está, com as torres que você quiser, você também pode trazer heróis para o mapa.",
+        "ano": "Lançado em 2018",
+        "imagem": "https://play-lh.googleusercontent.com/4te8y2It_nyY4yX5jcSEFaTDro98302l9EnSbkJyCobGUo8GWxteV_8kJ8nlXyStxw"
+    }
+
+
+]
