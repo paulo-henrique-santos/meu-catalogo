@@ -1,6 +1,6 @@
 ### Curso Técnico de Desenvolvimento de Sistemas - Senai Itapeva
 **Descrição:**
-O aplicativo Meu Catálogo foi criado para mostrar os meus gostos sobre jogos, dentro do nosso site você pode ver meus jogos favoritos e recomendações.
+O aplicativo Meu Catálogo foi criado para mostrar os meus gostos sobre jogos, dentro do nosso site você pode ver meus jogos favoritos.
 ## Índice
 * [Funcionalidades](#funcionalidades)
 * [Tecnologias Utilizadas](#tecnologias-utilizadas)
@@ -9,7 +9,6 @@ O aplicativo Meu Catálogo foi criado para mostrar os meus gostos sobre jogos, d
 * [Licença](#licença)
 ## Funcionalidades
  - Ver meus jogos favoritos
- - Ver recomendações de jogos (minha opinião)
 ## Tecnologias Utilizadas
 - **Linguagem/Frameworks:**
  Liste as principais tecnologias usadas no projeto, como por exemplo:
